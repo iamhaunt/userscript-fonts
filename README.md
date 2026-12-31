@@ -1,6 +1,6 @@
 <div align="center">
 
-# Universal Google Sans
+# Universal Google Sans / SF Pro Rounded
 
 **Google Sans on every website, except Gemini.**
 
