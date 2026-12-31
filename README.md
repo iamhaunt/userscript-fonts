@@ -10,7 +10,7 @@
 ## Install
 
 1. Install [Violentmonkey](https://violentmonkey.github.io/get-it/)
-2. Install [Google Sans](https://update.greasyfork.org/scripts/585445/Universal%20Google%20Sans.user.js)or [SF Pro Rounded](https://update.greasyfork.org/scripts/595655/SF%20Rounded%20Everwhere.user.js)
+2. Install [Google Sans](https://update.greasyfork.org/scripts/585445/Universal%20Google%20Sans.user.js) or [SF Pro Rounded](https://update.greasyfork.org/scripts/595655/SF%20Rounded%20Everwhere.user.js)
 3. Reload 
 
 ## License
