@@ -1,10 +1,6 @@
 <div align="center">
 
-# [Universal Google Sans](<p align="center">
-  <img src="./Google%20Sans.png" alt="Google Sans" width="600" />
-</p>
-)
- / SF Pro Rounded
+# Universal Google Sans/ SF Pro Rounded
 
 [![Install](https://img.shields.io/badge/Install-userscript-0B57D0?style=for-the-badge)](https://update.greasyfork.org/scripts/585445/Universal%20Google%20Sans.user.js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
