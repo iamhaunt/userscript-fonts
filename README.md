@@ -1,8 +1,7 @@
 <div align="center">
 
-# Universal Google Sans / SF Pro Rounded
-
-**Google Sans on every website, except Gemini.**
+# [Universal Google Sans](https://raw.githubusercontent.com/iamhaunt/userscript-fonts/main/Google%20Sans.png)
+ / SF Pro Rounded
 
 [![Install](https://img.shields.io/badge/Install-userscript-0B57D0?style=for-the-badge)](https://update.greasyfork.org/scripts/585445/Universal%20Google%20Sans.user.js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
